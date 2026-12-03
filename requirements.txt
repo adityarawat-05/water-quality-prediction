@@ -1,0 +1,10 @@
+pandas>=1.5,<3
+numpy>=1.24,<2
+matplotlib>=3.7
+seaborn>=0.12
+scikit-learn>=1.2
+joblib>=1.2
+jupyter>=1.0
+nbformat>=5.8
+nbclient>=0.8
+streamlit>=1.24
